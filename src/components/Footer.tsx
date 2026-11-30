@@ -14,7 +14,7 @@ const Footer = () => {
     },
     {
       name: 'LinkedIn',
-      url: 'https://www.linkedin.com/in/shardendumishra22',
+      url: 'https://www.linkedin.com/in/mishrashardendu22',
       icon: <Linkedin className="w-5 h-5" />,
     },
   ];
